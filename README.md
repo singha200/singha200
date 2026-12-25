@@ -1,14 +1,19 @@
 ## Hi, I'm Ashwani Singh
 
-Staff Platform Engineer with 12+ years building and operating cloud platforms across AWS, Kubernetes, OpenShift, Terraform, CI/CD, GitOps, and SRE.
+Staff Platform Engineer with 12+ years across DevOps, Cloud, and SRE, focused on automation, reliability, and sustainable systems.
 
-Most of my day to day work lives in private enterprise repositories, so I use GitHub to share practical platform engineering notes, architecture tradeoffs, and interview prep material.
+In the AI era, building anything is easy. The real moat is running it in production, fixing real production issues, and scaling systems that hold up under load. Most of my daily work lives in private enterprise repositories, so I use GitHub to share practical platform engineering notes, architecture tradeoffs, and interview prep material.
 
-### What I focus on
-* Kubernetes and OpenShift at scale (control plane, upgrades, multi AZ state, scheduling, Cilium and eBPF)
-* Internal Developer Platforms, GitOps with ArgoCD, Tekton, Terraform, and Crossplane
-* Reliability engineering, OpenTelemetry, Thanos, SLOs, and incident leadership
-* Cloud cost optimization (FinOps) and pragmatic platform tradeoffs
+### Engineering & Coding
+* **Python:** Cloud and workflow automation using AWS Lambda and Step Functions
+* **Go:** Kubernetes automation including custom controllers and operators
+* **Frontend:** Lightweight Vue.js for internal tooling
+
+### Core Tech Stack
+* **Platforms & Orchestration:** Containers, Kubernetes, Amazon EKS, OpenShift
+* **Developer Platform & GitOps:** Backstage, reusable golden paths, Terraform, Crossplane, Tekton, ArgoCD
+* **Security & Supply Chain (DevSecOps):** Kyverno, OPA, Red Hat Advanced Cluster Security, Cosign, SBOM
+* **Reliability & AI Infrastructure:** Observability, GPU scheduling, LLMOps on OpenShift AI, AgentOps
 
 ### Featured work
 * **[from-zero-to-principal](https://github.com/singha200/from-zero-to-principal)**: Structured guides covering Kubernetes architecture, distributed system design, and Staff or Principal engineering narratives
