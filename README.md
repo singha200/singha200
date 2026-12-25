@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Ashwani Singh
 
-<!--
-**singha200/singha200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Staff Platform Engineer with 12+ years building and operating cloud platforms across AWS, Kubernetes, OpenShift, Terraform, CI/CD, GitOps, and SRE.
 
-Here are some ideas to get you started:
+Most of my day to day work lives in private enterprise repositories, so I use GitHub to share practical platform engineering notes, architecture tradeoffs, and interview prep material.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I focus on
+* Kubernetes and OpenShift at scale (control plane, upgrades, multi AZ state, scheduling, Cilium and eBPF)
+* Internal Developer Platforms, GitOps with ArgoCD, Tekton, Terraform, and Crossplane
+* Reliability engineering, OpenTelemetry, Thanos, SLOs, and incident leadership
+* Cloud cost optimization (FinOps) and pragmatic platform tradeoffs
+
+### Featured work
+* **[from-zero-to-principal](https://github.com/singha200/from-zero-to-principal)**: Structured guides covering Kubernetes architecture, distributed system design, and Staff or Principal engineering narratives
+* **[sredevopstoolsinstall](https://github.com/singha200/sredevopstoolsinstall)**: Bootstrap scripts for common DevOps and SRE tools on fresh Linux VMs
+* **[awesome-cloud-dev-exercises](https://github.com/singha200/awesome-cloud-dev-exercises)**: Hands on cloud exercises across AWS, GCP, and Azure
+
+### Writing, mentoring, and links
+* **1:1 calls and mentorship:** [Topmate](https://topmate.io/ashwani_platform_devops_ai)
+* **LinkedIn:** [linkedin.com/in/ashwani200](https://www.linkedin.com/in/ashwani200/)
+* **Substack:** [substack.com/@asingh200](https://substack.com/@asingh200)
+* **X:** [x.com/yetis200](https://x.com/yetis200)
